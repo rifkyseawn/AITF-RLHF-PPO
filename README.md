@@ -1,5 +1,4 @@
 # Proximal Policy Optimization for Language Model Alignment
-**Research Portfolio – Rifky Setiawan, Universitas Gadjah Mada (UGM)**
 
 ## Abstract
 
@@ -26,9 +25,10 @@ The framework operates via a cyclic mechanism:
 - **Advantage Computation**: Rewards and value estimates construct generalized advantage estimates across token-wise generation steps.
 - **Optimization Phase**: PPO parameters are updated through backpropagation of the surrogate loss mechanism across sampled epochs.
 
-## Responsible Use and Research Intent
+## Acknowledgments & Research Intent
 
-This implementation serves primarily as an academic artifact to demonstrate architectural comprehension and software engineering proficiency in reinforcement learning paradigms. It illustrates foundational methodologies for aligning large language models with intended behavioral profiles. It is strictly intended for research, study, and portfolio demonstration.
+This implementation serves primarily as an academic artifact to demonstrate architectural comprehension and software engineering proficiency in advanced machine learning contexts. Developed as part of the AI Exploration phase for the **AI Talent Factory** program, it illustrates foundational methodologies for building and scaling deep neural architectures. This repository is strictly intended for research, study, and portfolio demonstration.
 
 ---
 *Author: Rifky Setiawan | Universitas Gadjah Mada (UGM)*
+
